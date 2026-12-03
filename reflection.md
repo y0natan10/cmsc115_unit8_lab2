@@ -69,5 +69,14 @@ Iteration 3: final version passing all tests
 ## Final Reflection
 
 - How did AI responses change across prompts?
+for the first response it simply took a guess on what the method should actually do.
+i'm guessing the reason it knew to do a max value is because of how simple the prompt was,
+simple prompts come from simple places, such as an intro class,
+and a common simple problem is finding the max value of an array
+
 - How did testing affect your changes?
+it didn't, i simply followed the instructions in the assignment
+
 - What did version control help you understand?
+that working from an already existing repository that has a deleted url is a headache, 
+and it is better to clone a repository's history than to do whatever i did
