@@ -1,14 +1,23 @@
+// iteration 1
 public class NumberProgram {
 
-    public static void main(String[] args) {
-        int[] values = {3, 7, 2, 9, 4};
+    public static int findResult(int[] values) {
+        if (values == null || values.length == 0) {
+            throw new IllegalArgumentException("Array must not be null or empty.");
+        }
 
-        int result = findResult(values);
-
-        System.out.println("Result: " + result);
+        // Replace this logic with your desired calculation
+        int result = values[0];
+        for (int value : values) {
+            if (value > result) {
+                result = value;
+            }
+        }
+        return result;
     }
 
-    public static int findResult(int[] values) {
-        return 0;
+    public static void main(String[] args) {
+        int[] sample = {4, 15, 8, 23, 2};
+        System.out.println(findResult(sample));
     }
 }
