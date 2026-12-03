@@ -18,7 +18,7 @@ Tests passed/failed:
 the test involving an empty array failed, all other tests passed
 
 What surprised you:
-the prompt privded by the assignment gives the AI no context, 
+the prompt provided by the assignment gives the AI no context, 
 and yet it still managed to pass most test cases
 
 Commit message:
@@ -29,16 +29,20 @@ Iteration 1: 3/4 tests passed
 ## Iteration 2
 
 What changed:
--
+AI created a new method called findLargest, 
+which is called by findResult, 
+which is called in the main method.
 
 What improved:
--
+the general organization slightly improved, 
+as there is now a clearly named method to find the largest value in an array.
 
 What still failed and why:
--
+the test involving an array of length 0 still fails, 
+since the AI doesn't know what the test case needs.
 
 Commit message:
--
+Iteration 2: largest value implementation
 
 ---
 
