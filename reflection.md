@@ -49,16 +49,20 @@ Iteration 2: largest value implementation
 ## Iteration 3
 
 Final behavior:
--
+all tests passed
 
-What was fixed:
--
+What was fixed: 
+main change was the seperation of the null check and the length being 0 check.
+if array is null, throw an error.
+if the array is 0 length, return Integer.MIN_VALUE instead of throwing an error
 
 What you learned:
--
+while AI is near perfect for small tasks,
+it needs as much context information as possible in order to what we want.
+Also, it would be significantly faster to do tasks that you know how to do yourself
 
 Commit message:
--
+Iteration 3: final version passing all tests
 
 ---
 
